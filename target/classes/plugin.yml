@@ -1,0 +1,4 @@
+name: UNIVERSALCODE-CZEK
+version: '1.0-SNAPSHOT'
+main: pl.katix.Main
+api-version: '1.18'
