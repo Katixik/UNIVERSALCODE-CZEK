@@ -9,7 +9,7 @@ import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 
 @Command(name = "adminczek")
-@Permission("chunkmc.czek.admin")
+@Permission("universalcode.czek.admin")
 public class CzekReload {
 
     private final PluginConfig pluginConfig;
